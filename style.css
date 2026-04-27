@@ -1,7 +1,8 @@
 body {
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 2rem 1.5rem;
+    background: #efeae0;
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
 }
 
 .nav-links {
@@ -18,3 +19,5 @@ body {
     text-decoration: none;
     color: #555;
 }
+
+
